@@ -33,7 +33,7 @@
       * *Add this file to mutltirun*
       * *Edit multirun file*
       * *Run multirun* (asynchronously?)
-    * Setup:
+    * [Setup](RemoteExecSetup):
 * **Dataset viewing utilities**
   * SAS Universal Viewer + samba
     * Display libraries
