@@ -1,0 +1,11 @@
+ * https://github.com/thinca/vim-quickrun
+ * https://realpython.com/blog/python/vim-and-python-a-match-made-in-heaven/
+ * https://www.fullstackpython.com/vim.html
+ * http://joelhooks.com/blog/2013/04/23/5-essential-vim-plugins/
+ * https://github.com/ctrlpvim/ctrlp.vim
+ * https://habrahabr.ru/post/224979/
+ * https://github.com/majutsushi/tagbar
+ * https://github.com/xolox/vim-easytags
+ * http://ctags.sourceforge.net/
+ * https://www.ibm.com/developerworks/library/l-vim-script-1/index.html
+ * http://vim.wikia.com/wiki/Use_Vim_like_an_IDE
